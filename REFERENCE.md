@@ -412,4 +412,3 @@ Version String
 Data type: `String`
 
 Name of Archive resource to order upon.
-
