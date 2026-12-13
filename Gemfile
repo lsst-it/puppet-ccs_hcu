@@ -4,6 +4,7 @@
 source ENV['GEM_SOURCE'] || 'https://rubygems.org'
 
 group :test do
+  gem 'json', '< 3.0',                          :require => false
   gem 'voxpupuli-test', '~> 15.0',              :require => false
   gem 'puppet_metadata', '~> 6.0',              :require => false
   gem 'puppet-lint-package_ensure-check',       :require => false
